@@ -1,0 +1,20 @@
+{
+    "name": "ekaterina/demo-flower-suite-app",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^11.0",
+        "ekaterina-umetskaya/flower-suite": "*"
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../02_package/flower-suite",
+            "options": {
+                "symlink": true
+            }
+        }
+    ],
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
